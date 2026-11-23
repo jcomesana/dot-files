@@ -143,6 +143,7 @@ zi load "zsh-users/zsh-autosuggestions"
 zi load "zsh-users/zsh-completions"
 zi load "zsh-users/zsh-syntax-highlighting"
 zi load "gradle/gradle-completion"
+zi load "greymd/docker-zsh-completion"
 zi load "Aloxaf/fzf-tab"
 
 bindkey -M emacs '^P' history-substring-search-up
