@@ -5,12 +5,8 @@
 add_newline = false
 
 format = """
-$os\
 $shell\
-[](bg:#33658A fg:#ffffff)\
 $directory\
-[](fg:#33658A bg:#ffffff)\
-[](fg:#ffffff)\
 $git_branch\
 $git_status\
 $docker_context\
@@ -34,7 +30,7 @@ $cmd_duration
 [os]
 format = '[ $symbol]($style)'
 style = "bg:#FFFFFF fg:#000000"
-disabled = false
+disabled = true
 
 [os.symbols]
 AIX = " "
@@ -99,19 +95,19 @@ Zorin = " "
 [shell]
 disabled = false
 style = "bg:#FFFFFF fg:#000000"
-format = '[$indicator]($style)'
+format = '[ $indicator ]($style)'
 fish_indicator = 'fish'
 
 [directory]
-style = "bg:#33658A"
-format = "[  $path ]($style)"
+style = "bg:#FFFFFF fg:#000000"
+format = "[  $path  ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
 
 [git_branch]
 symbol = ""
 style = "bg:#FFFFFF fg:#000000"
-format = "\b[ $symbol $branch ]($style)"
+format = "\b[ $symbol $branch ]($style)"
 
 [git_status]
 conflicted = ''
@@ -124,30 +120,30 @@ staged = '  ${count} '
 stashed = '  '
 deleted = '  ${count} '
 style = "bg:#ffffff fg:#000000"
-format = '[$all_status$ahead_behind ]($style)[](fg:#FFFFFF)'
+format = '[$all_status$ahead_behind  ]($style)'
 
 [cmake]
-format = "\b[ $symbol($version )]($style)[](fg:#FFFFFF)"
+format = "\b[ $symbol($version)  ]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
 
 [gradle]
-format = "\b[ $symbol($version )]($style)[](fg:#FFFFFF)"
+format = "\b[ $symbol($version)  ]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
 
 [nodejs]
-format = "\b[ $symbol($version )]($style)[](fg:#FFFFFF)"
+format = "\b[ $symbol($version)  ]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
 
 [python]
-format = "\b[ ${symbol}${pyenv_prefix}(${version} )(($virtualenv) )]($style)[](fg:#FFFFFF)"
+format = "\b[ ${symbol}${pyenv_prefix}(${version}) (($virtualenv) )]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
 
 [rust]
-format = "\b[ $symbol($version )]($style)[](fg:#FFFFFF)"
+format = "\b[ $symbol($version)  ]($style)"
 symbol = '󱘗 '
 style = "bg:#ffffff fg:#000000"
 
@@ -167,7 +163,7 @@ min_time = 500
 # Disable the package module, hiding it from the prompt completely
 [package]
 disabled = false
-format = "\b[ $symbol($version )]($style)[](fg:#FFFFFF)"
+format = "\b[ $symbol($version)  ]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
 
