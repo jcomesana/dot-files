@@ -16,7 +16,7 @@ $nodejs\
 $python\
 $rust\
 $package
-[ ](bg:#FFFFFF fg:#000000)[ ](fg:#ffffff)
+$character
 """
 
 right_format = """
@@ -160,12 +160,17 @@ format = '[](fg:#ffffff bg:#2f332f)[ 󱦟 $duration ]($style)'
 style = 'bg:#FFFFFF fg:#000000'
 min_time = 500
 
-# Disable the package module, hiding it from the prompt completely
 [package]
 disabled = false
 format = "\b[ $symbol($version)  ]($style)"
 symbol = ' '
 style = "bg:#ffffff fg:#000000"
+
+[character]
+disabled = false
+success_symbol = '[ ](bg:#FFFFFF fg:#000000)'
+error_symbol = '[ ](bg:#FFFFFF fg:#000000)'
+format = "$symbol[ ](fg:#ffffff)"
 
 [aws]
 disabled = true
