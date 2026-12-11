@@ -77,10 +77,6 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza -1 --color=always $realpath'
 # switch group using `<` and `>`
 zstyle ':fzf-tab:*' switch-group '<' '>'
 
-# Turn on completions.
-autoload -U compinit
-compinit
-
 # Set up a nicer prompt than the default.
 autoload -U colors && colors
 setopt PROMPT_SUBST
@@ -145,6 +141,10 @@ zi load "zsh-users/zsh-syntax-highlighting"
 zi load "gradle/gradle-completion"
 zi load "greymd/docker-zsh-completion"
 zi load "Aloxaf/fzf-tab"
+
+# Turn on completions.
+autoload -U compinit
+compinit
 
 bindkey -M emacs '^P' history-substring-search-up
 bindkey -M emacs '^N' history-substring-search-down
