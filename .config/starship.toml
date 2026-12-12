@@ -20,7 +20,7 @@ $character
 """
 
 right_format = """
-[](fg:#2f332f)\
+[](fg:#FFFFFF)\
 $status\
 $cmd_duration
 """
@@ -149,14 +149,14 @@ style = "bg:#ffffff fg:#000000"
 
 [status]
 disabled = false
-style = 'bold green bg:#2f332f'
-failure_style = 'fg:#ef0b0b bg:#2f332f'
+style = 'bold green bg:#FFFFFF'
+failure_style = 'fg:#ef0b0b bg:#FFFFFF'
 symbol = ''
 success_symbol = ''
 format = '[ $symbol $status ]($style)'
 
 [cmd_duration]
-format = '[](fg:#ffffff bg:#2f332f)[ 󱦟 $duration ]($style)'
+format = '[ 󱦟 $duration ]($style)'
 style = 'bg:#FFFFFF fg:#000000'
 min_time = 500
 
