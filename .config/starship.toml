@@ -149,8 +149,8 @@ style = "bg:#ffffff fg:#000000"
 
 [status]
 disabled = false
-style = 'bold green bg:#FFFFFF'
-failure_style = 'fg:#ef0b0b bg:#FFFFFF'
+style = 'fg:#05910D bg:#FFFFFF'
+failure_style = 'fg:#B00B0B bg:#FFFFFF'
 symbol = ''
 success_symbol = ''
 format = '[ $symbol $status ]($style)'
